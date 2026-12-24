@@ -47,7 +47,7 @@ var dataset = {
     {"id": "keterangan", "nama": "textarea", "arr": "", "info": "", "perlu": "0"}
   ], "data": [
     {"id": 1, "nama": "Template PPT DonatJS", "jenis": "Template", "berkas": "/unduh/template/Template_DonatJS_Learn.pptx", "keterangan": "8 slide bertema biru dan emas dengan motif bar dan donut chart, siap diedit."},
-    {"id": 2, "nama": "Latar Meeting 1", "jenis": "Latar", "berkas": "unduh/latar/latar-1.png", "keterangan": "PNG 1920x1080 untuk Zoom atau Google Meet. Biru gradasi dengan donut dan bar chart."},
+    {"id": 2, "nama": "Latar Meeting 1", "jenis": "Latar", "berkas": "https://sismadi.com/lab-learn/unduh/latar/latar-1.png", "keterangan": "PNG 1920x1080 untuk Zoom atau Google Meet. Biru gradasi dengan donut dan bar chart."},
     {"id": 3, "nama": "Latar Meeting 2", "jenis": "Latar", "berkas": "unduh/latar/latar-2.png", "keterangan": "PNG 1920x1080 untuk Zoom atau Google Meet. Navy gelap dengan donut besar di sisi kanan."},
     {"id": 4, "nama": "Latar Meeting 3", "jenis": "Latar", "berkas": "/unduh/latar/latar-3.png", "keterangan": "PNG 1920x1080 untuk Zoom atau Google Meet. Putih kebiruan dengan donut dan bar biru muda."},
     {"id": 5, "nama": "Latar Meeting 4", "jenis": "Latar", "berkas": "/unduh/latar/latar-4.png", "keterangan": "PNG 1920x1080 untuk Zoom atau Google Meet. Navy dengan donut dan bar beraksen emas."},
