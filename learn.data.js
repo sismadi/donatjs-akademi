@@ -46,14 +46,14 @@ var dataset = {
     {"id": "berkas", "nama": "text", "arr": "", "info": "", "perlu": "1"},
     {"id": "keterangan", "nama": "textarea", "arr": "", "info": "", "perlu": "0"}
   ], "data": [
-    {"id": 1, "nama": "Template PPT DonatJS", "jenis": "Template", "berkas": "unduh/template/Template_DonatJS_Learn.pptx", "keterangan": "8 slide bertema biru dan emas dengan motif bar dan donut chart, siap diedit."},
-    {"id": 2, "nama": "Latar Meeting 1", "jenis": "Latar", "berkas": "https://sismadi.com/lab-learn/unduh/latar/latar-1.png", "keterangan": "PNG 1920x1080 untuk Zoom atau Google Meet. Biru gradasi dengan donut dan bar chart."},
-    {"id": 3, "nama": "Latar Meeting 2", "jenis": "Latar", "berkas": "unduh/latar/latar-2.png", "keterangan": "PNG 1920x1080 untuk Zoom atau Google Meet. Navy gelap dengan donut besar di sisi kanan."},
-    {"id": 4, "nama": "Latar Meeting 3", "jenis": "Latar", "berkas": "unduh/latar/latar-3.png", "keterangan": "PNG 1920x1080 untuk Zoom atau Google Meet. Putih kebiruan dengan donut dan bar biru muda."},
-    {"id": 5, "nama": "Latar Meeting 4", "jenis": "Latar", "berkas": "unduh/latar/latar-4.png", "keterangan": "PNG 1920x1080 untuk Zoom atau Google Meet. Navy dengan donut dan bar beraksen emas."},
-    {"id": 6, "nama": "Latar Meeting 5", "jenis": "Latar", "berkas": "unduh/latar/latar-5.png", "keterangan": "PNG 1920x1080 untuk Zoom atau Google Meet. Biru dengan donut tiga warna dan bar chart."},
-    {"id": 7, "nama": "Panduan Admin", "jenis": "Panduan", "berkas": "unduh/manual/manual-admin.pdf", "keterangan": "PDF. Pengaturan awal, pengguna, kursus, delegasi, sertifikat, dan laporan."},
-    {"id": 8, "nama": "Panduan Dosen", "jenis": "Panduan", "berkas": "unduh/manual/manual-dosen.pdf", "keterangan": "PDF. Menyusun kursus, materi, bank soal, memantau peserta, dan siaran pesan."},
-    {"id": 9, "nama": "Panduan Mahasiswa", "jenis": "Panduan", "berkas": "unduh/manual/manual-mahasiswa.pdf", "keterangan": "PDF. Daftar akun, ikut kursus, ujian, sertifikat, dan verifikasi."}
+    {"id": 1, "nama": "Template PPT DonatJS", "jenis": "Template", "berkas": "https://sismadi.com/assets/template/Template_DonatJS_Learn.pptx", "keterangan": "8 slide bertema biru dan emas dengan motif bar dan donut chart, siap diedit."},
+    {"id": 2, "nama": "Latar Meeting 1", "jenis": "Latar", "berkas": "https://sismadi.com/assets/latar/latar-1.png", "keterangan": "PNG 1920x1080 untuk Zoom atau Google Meet. Biru gradasi dengan donut dan bar chart."},
+    {"id": 3, "nama": "Latar Meeting 2", "jenis": "Latar", "berkas": "https://sismadi.com/assets/latar/latar-2.png", "keterangan": "PNG 1920x1080 untuk Zoom atau Google Meet. Navy gelap dengan donut besar di sisi kanan."},
+    {"id": 4, "nama": "Latar Meeting 3", "jenis": "Latar", "berkas": "https://sismadi.com/assets/latar/latar-3.png", "keterangan": "PNG 1920x1080 untuk Zoom atau Google Meet. Putih kebiruan dengan donut dan bar biru muda."},
+    {"id": 5, "nama": "Latar Meeting 4", "jenis": "Latar", "berkas": "https://sismadi.com/assets/latar/latar-4.png", "keterangan": "PNG 1920x1080 untuk Zoom atau Google Meet. Navy dengan donut dan bar beraksen emas."},
+    {"id": 6, "nama": "Latar Meeting 5", "jenis": "Latar", "berkas": "https://sismadi.com/assets/latar/latar-5.png", "keterangan": "PNG 1920x1080 untuk Zoom atau Google Meet. Biru dengan donut tiga warna dan bar chart."},
+    {"id": 7, "nama": "Panduan Admin", "jenis": "Panduan", "berkas": "https://sismadi.com/assets/manual/manual-admin.pdf", "keterangan": "PDF. Pengaturan awal, pengguna, kursus, delegasi, sertifikat, dan laporan."},
+    {"id": 8, "nama": "Panduan Dosen", "jenis": "Panduan", "berkas": "https://sismadi.com/assets/manual/manual-dosen.pdf", "keterangan": "PDF. Menyusun kursus, materi, bank soal, memantau peserta, dan siaran pesan."},
+    {"id": 9, "nama": "Panduan Mahasiswa", "jenis": "Panduan", "berkas": "https://sismadi.com/assets/manual/manual-mahasiswa.pdf", "keterangan": "PDF. Daftar akun, ikut kursus, ujian, sertifikat, dan verifikasi."}
   ]}
 };
