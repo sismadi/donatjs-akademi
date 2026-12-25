@@ -82,7 +82,7 @@ var profilPublik = {
 };
 
 // SSO uji coba (sso-klien.js). Hapus baris script sso-klien.js di index.html untuk kembali ke login lokal.
-var appSso = {"server": "https://sso.donat.id/", "app": "LMS", "peranDitolak": ["admin"]};
+var appSso = {"server": "https://sso.donat.id/", "slug": "akademi", "app": "LMS", "peranDitolak": ["admin"]};
 
 var appLms = {"kursus": "kursus", "materi": "materi", "soal": "soal", "peserta": "peserta", "sertifikat": "sertifikat", "terbit": "Terbit", "pelajar": "mahasiswa", "awalan": "LMS-"};
 

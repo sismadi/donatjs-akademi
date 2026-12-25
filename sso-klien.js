@@ -33,7 +33,7 @@
         if (param === 'lokal') { return formLokal(); }
         var state = auth.rand(16);
         try { sessionStorage.setItem('sso.state', state); } catch (e) { return formLokal(); }
-        location.replace(S.server + '?login&app=' + encodeURIComponent(S.app) + '&state=' + state);
+        location.replace(S.server + '?auth/login/' + encodeURIComponent(S.slug) + '#state=' + state);
     };
 
     auth.controller.sso = function() {
